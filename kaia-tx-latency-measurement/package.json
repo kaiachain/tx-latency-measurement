@@ -16,6 +16,6 @@
     "dotenv": "16.4.5",
     "moment": "2.30.1",
     "parquetjs-lite": "0.8.7",
-    "@google-cloud/storage": "^7.12.0"
+    "@google-cloud/storage": "^7.22.0"
   }
 }
